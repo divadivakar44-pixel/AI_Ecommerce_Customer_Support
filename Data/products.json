@@ -1,0 +1,35 @@
+
+[
+  {
+    "product_id": "P101",
+    "name": "Wireless Headphones",
+    "price": 2499,
+    "category": "Electronics",
+    "description": "Bluetooth wireless headphones with noise cancellation",
+    "availability": "In Stock"
+  },
+  {
+    "product_id": "P102",
+    "name": "Smart Watch",
+    "price": 3999,
+    "category": "Electronics",
+    "description": "Smart watch with fitness tracking and heart rate monitoring",
+    "availability": "In Stock"
+  },
+  {
+    "product_id": "P103",
+    "name": "Bluetooth Speaker",
+    "price": 1999,
+    "category": "Electronics",
+    "description": "Portable Bluetooth speaker with powerful sound",
+    "availability": "In Stock"
+  },
+  {
+    "product_id": "P104",
+    "name": "Laptop",
+    "price": 55999,
+    "category": "Computers",
+    "description": "High performance laptop with 16GB RAM",
+    "availability": "Limited Stock"
+  }
+]

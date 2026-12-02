@@ -1,0 +1,39 @@
+
+[
+  {
+    "order_id": "ORD1001",
+    "customer": "Diwakar",
+    "product": "Wireless Headphones",
+    "amount": 2499,
+    "status": "Shipped",
+    "delivery_date": "2026-12-04",
+    "return_status": "Not Requested"
+  },
+  {
+    "order_id": "ORD1002",
+    "customer": "Rahul",
+    "product": "Smart Watch",
+    "amount": 3999,
+    "status": "Delivered",
+    "delivery_date": "2026-11-29",
+    "return_status": "Not Requested"
+  },
+  {
+    "order_id": "ORD1003",
+    "customer": "Priya",
+    "product": "Bluetooth Speaker",
+    "amount": 1999,
+    "status": "Processing",
+    "delivery_date": "2026-12-06",
+    "return_status": "Not Requested"
+  },
+  {
+    "order_id": "ORD1004",
+    "customer": "Arun",
+    "product": "Laptop",
+    "amount": 55999,
+    "status": "Delivered",
+    "delivery_date": "2026-11-25",
+    "return_status": "Not Requested"
+  }
+]
